@@ -30,7 +30,6 @@ def build_executable():
         "--onefile",                    # 打包成单个文件
         "--windowed",                   # Windows下不显示控制台窗口
         "--name=考勤计算工具",           # 可执行文件名称
-        "--icon=attendance.ico",        # 图标文件（如果存在）
         "--add-data=requirements.txt;.", # 包含依赖文件
         "--hidden-import=tkinterdnd2",   # 确保包含拖拽库
         "--hidden-import=pandas",       # 确保包含pandas

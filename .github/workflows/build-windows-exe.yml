@@ -28,7 +28,7 @@ jobs:
     
     - name: Build executable
       run: |
-        pyinstaller --onefile --windowed --name="考勤计算工具" --icon=attendance.ico --add-data="requirements.txt;." --hidden-import=tkinterdnd2 --hidden-import=pandas --hidden-import=openpyxl --clean attendance_gui.py
+        pyinstaller --onefile --windowed --name="考勤计算工具" --add-data="requirements.txt;." --hidden-import=tkinterdnd2 --hidden-import=pandas --hidden-import=openpyxl --clean attendance_gui.py
     
     - name: Upload executable as artifact
       uses: actions/upload-artifact@v4
